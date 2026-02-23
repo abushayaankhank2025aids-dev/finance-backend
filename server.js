@@ -11,7 +11,9 @@ app.get("/hello", (req, res) => {
 })
 
 // VERY IMPORTANT:
-app.listen(3000, "0.0.0.0", () => {
-  console.log("Backend running on port 3000")
-})
-// backend updated
+// Make sure to set the PORT environment variable before running the server
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server running on port ${PORT}`);
+});
